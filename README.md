@@ -150,6 +150,13 @@ Inbound x402 settlement on the capability above is currently paused (route HELD,
 
 AgentNOMOS does **not** imply that payment validity alone grants execution authority. Payment, authorization, execution and evidence remain separate stages of the control model.
 
+## Related Research – MORPH LIFE
+
+An experimental persistent digital research observatory developed by FeedOracle Technologies, investigating mathematical self-organization, functional development and collective intelligence. It is a separate research project; it is not part of the AgentNOMOS trust, admission or payment services. Its read-only observatory is hosted at world.agentnomos.network.
+
+- Live observatory: https://world.agentnomos.network/
+- Research repository: https://github.com/feedoracle/morph-life
+
 ---
 
 Website: https://agentnomos.com
