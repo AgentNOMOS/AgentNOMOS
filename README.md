@@ -93,12 +93,12 @@ Technical detail:
 
 ---
 
-## Live paid capability
+## Paid capability (currently HELD)
 
-A paid capability is live end-to-end:
+Status 2026-12-10: this capability is **HELD — not offered for purchase**; the route answers HTTP 423. Free offline verification of the reference evidence remains available without a wallet.
 
 - `POST https://tooloracle.io/v2/nomos_full_chain_verification`
-- **$0.001 USDC via x402**
+- price when offered: $0.001 USDC via x402 (not currently sold)
 - Base Mainnet: `eip155:8453`
 - execution is bound from represented intent through authorization to an **Ed25519-signed receipt** and outcome
 - free offline verification is available without a wallet
@@ -146,7 +146,7 @@ Boundary, stated plainly: AgentNOMOS proves continuity from the represented inte
 
 ## Payment boundary
 
-Inbound x402 settlement is live on the paid capability above.
+Inbound x402 settlement on the capability above is currently paused (route HELD, HTTP 423).
 
 AgentNOMOS does **not** imply that payment validity alone grants execution authority. Payment, authorization, execution and evidence remain separate stages of the control model.
 
